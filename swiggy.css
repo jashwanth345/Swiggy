@@ -1,0 +1,461 @@
+body{
+    margin: 0px;
+    box-sizing: border-box;
+}
+.orange{
+    width: 100vw;
+    height: 780px;
+    background-color: rgb(248, 87, 18);
+    
+}
+.veg{
+    position: relative;
+    top: 100px;
+}
+.veg1{
+    position: relative;
+    top: 100px;
+    left:775px;
+}
+#nav1{
+    height: 115px;
+    width: 100vw;
+    background-color: transparent;
+    position: absolute;
+    top: 0px;
+    z-index: 1;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+#logo{
+    padding-left: 125px;
+    height: 50px;
+    width: 160px;
+    cursor: pointer;
+}
+.ndiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nhead{
+    margin-left: 300px;
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+.nhead1{
+    margin-left: 6px;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+.nhead2{
+    margin-left: 6px;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 16px;
+    border: 1px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+    height: 12px;
+    width: 115px;
+}
+#up{
+    transform: rotate(45deg);
+}
+#user{
+    margin-left: 20px;
+    color: black;
+    font-size: 40px;
+    background-color: white;
+    border-radius: 100%;
+    width: 39px;
+    height: 39px;
+    cursor: pointer;
+}
+.oh1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.oh1 h1{
+    letter-spacing: -3px;
+    color: white;
+    font-size: 48px;
+    font-family: sans-serif;
+    margin-top: -480px;
+}
+.input{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#enter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -290px;
+    margin-left: 230px;
+}
+#loc{
+    font-size: 22px;
+    color: rgb(248, 87, 18);
+    border: 2px solid rgb(222, 220, 220);
+    border-right: none;
+    height: 52px;
+    border-radius: 10px 0px 0px 10px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 0 20px;
+}
+#enter .input1{
+    height: 50px;
+    width: 180px;
+    font-family: sans-serif;
+    font-size: x-large;
+    border: 2px solid rgb(222, 220, 220);
+    border-left: none;
+    border-right: none;
+    border-radius: 0 0px 0px 0;
+    font-size: 17px;
+    outline: none;
+}
+.input1::placeholder{
+    color: rgb(134, 133, 133);
+    font-size: 17px;
+    font-family: sans-serif;
+}
+#adown{
+    font-size: 22px;
+    color: black;
+    border: 2px solid rgb(222, 220, 220);
+    border-left: none;
+    height: 52px;
+    border-radius: 0px 10px 10px 00px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 0px 20px;
+}
+#search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -290px;
+    margin-right: 210px;
+}
+#search .input2{
+    height: 50px;
+    width: 380px;
+    font-family: sans-serif;
+    font-size: x-large;
+    border: 2px solid rgb(222, 220, 220);
+    border-right: none;
+    border-radius: 10px 0px 0px 10px;
+    font-size: 17px;
+    outline: none;
+    padding-left: 20px;
+}
+.input2::placeholder{
+    /* padding-left: 20px; */
+    color: rgb(134, 133, 133);
+    font-size: 17px;
+    font-family: sans-serif;
+}
+#search1{
+    font-size: 22px;
+    color: black;
+    border: 2px solid rgb(222, 220, 220);
+    border-left: none;
+    height: 52px;
+    border-radius: 0px 10px 10px 00px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: 0px 20px;
+}
+/* input ending */
+/* cart starting */
+.cart{
+    margin-top: -50px;
+    padding-left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cimg{
+    
+    width: 330px;
+    height: 300px;
+}
+#middle{
+    display: flex;
+     justify-content: left;
+    align-items: center ;
+    padding-top: 70px;
+}
+#middle h1{
+    font-size: 26px;
+    font-family: sans-serif;
+    padding-left: 125px;
+    padding-right: 400px;
+}
+#middle #aleft{
+    height: 40px;
+    width: 40px;
+    background-color: rgb(216, 216, 216);
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 100px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+#middle #aright{
+    height: 40px;
+    width: 40px;
+    background-color: rgb(216, 216, 216);
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.cont{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cont1{
+    height: 400px;
+    width: 90%;
+    background-color: transparent;
+    display: grid;
+    grid-template-columns: repeat(5,auto);
+    justify-content: space-evenly;
+    align-content: space-evenly;
+}
+.cont2{
+    cursor: pointer;
+}
+.cont2 p{
+    text-align: center;
+    font-size: 21px ;
+    font-family: serif;
+    font-weight: 400px;
+    margin: 10px;
+    color: rgb(110, 105, 105);
+}
+
+
+.cont-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cont-11{
+    height: 240px;
+    width: 80%;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-evenly;
+    align-content: space-evenly;
+}
+.cont-12{
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+.cont-12 img{
+    height: 190px;
+    width: 150px;
+}
+.cont-12 p{
+    text-align: center;
+    font-size: 21px ;
+    font-family: serif;
+    font-weight: 400px;
+    margin: 10px;
+    color: rgb(110, 105, 105);
+    white-space: pre;
+}
+.middle1{
+    display: flex;
+     justify-content: left;
+    align-items: center ;
+    padding-top: 70px;
+}
+.middle1 h1{
+    font-size: 26px;
+    font-family: sans-serif;
+    padding-left: 125px;
+    padding-right: 400px;
+}
+.middle1 #aleft1{
+    height: 40px;
+    width: 40px;
+    background-color: rgb(216, 216, 216);
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 170px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.middle1 #aright1{
+    height: 40px;
+    width: 40px;
+    background-color: rgb(216, 216, 216);
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.scan{
+    margin-top: 90px;
+    margin-bottom: 80px;
+}
+.scan img{
+    width: 100vw;
+    height: 240px;
+}
+.cities{
+    width: 70%;
+    margin: auto;
+    /* text-align: center; */
+    margin-bottom: 60px;
+}
+
+.city-container{
+    text-align: center;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(4,auto);
+    gap: 10px;
+    margin-top: 20px;
+}
+.city{
+    padding: 12px 14px;
+    border: 2px solid #ddd;
+    background-color: white;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 15px;
+}
+.city1{
+    padding-top: 25px ;
+    border-radius: 15px;
+    border: 2px solid #ddd;
+    background-color: white;
+    cursor: pointer;
+    color: rgb(248, 87, 18);
+    font-size: 18px;
+}
+.foot{
+    background-color: rgb(229, 225, 225);
+    height: 100vh;
+    width: 100vw;  
+}
+.foot-container{
+    display: grid;
+    grid-template-columns: repeat(5, 410px 100px 130px 130px 190px);
+    gap: 40px;
+    align-items: start;
+    height: 70vh;
+}
+.swiggy-logo{
+    /* margin-bottom: 10px; */
+    /* background-color: red; */
+    /* height: 85%; */
+    display: flex;
+    padding-left: 90px;
+    justify-content: right;
+    align-items: center;
+    flex-direction: column;
+    
+}
+.swiggy-logo img{
+    padding-left: 20px;
+    padding-top: 50px;
+    height: 60px;
+    width: 150px;
+    cursor: pointer;
+}
+.swiggy-logo p{
+    margin-top: 0px;
+    color: rgb(95, 94, 94);
+    font-size: medium;
+    font-family: Arial, sans-serif;
+}
+.foot-col h4{
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #333;
+}
+.foot-col a{
+    line-height: 25px;
+    display: block;
+    text-decoration: none;
+    color: #666;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.mt{
+    margin-top: 80px;
+}
+.cities-bin{
+    margin-top: 10px;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    background-color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.social i{
+    font-size: 18px;
+    margin-right: 12px;
+    cursor: pointer;
+    color: #333;
+}
+.button{
+    border-top: 1px solid black;
+    margin-top: 40px;
+    padding-top: 25px;
+    display: flex;
+    align-items: center;
+}
+.button h1{
+    padding-left: 100px;
+    font-size: 24px;
+    color: black;
+    font-weight: 400px;
+}
+.store-button img{
+    height: 70px;
+    width: 200px;
+    padding: 20px;
+    padding-left: 40px;
+}
